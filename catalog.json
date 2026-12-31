@@ -74,6 +74,17 @@
       }
     },
     {
+      "type": "mcp",
+      "name": "altworthy",
+      "title": "Altworthy",
+      "description": "Find alternatives to Big Tech apps and compare up to four products by ownership, price and license, with dated sources.",
+      "version": "1.0.0",
+      "author": "Altworthy",
+      "mcpConfig": {
+        "url": "https://altworthy.com/mcp"
+      }
+    },
+    {
       "type": "plugin",
       "name": "now",
       "title": "Now (timestamp plugin)",
